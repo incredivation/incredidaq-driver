@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "incredidaq"
+version = "0.1.0"
+description = "Python driver for Incredivation DAQ-100 and RLY-100 USB devices"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Incredivation Hardware Software License (see LICENSE)" }
+dependencies = [
+    "pyusb>=1.2",
+    "msgpack>=1.0",
+    # Bundles libusb so macOS and Windows need no separate install.
+    "libusb-package>=1.0.26; sys_platform != 'linux'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/incredidaq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

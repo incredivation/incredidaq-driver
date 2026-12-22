@@ -1,0 +1,74 @@
+Incredivation Hardware Software License
+Version 1.0
+
+Copyright (c) 2026 Incredivation, Inc. All rights reserved.
+
+1. Definitions
+
+"Software" means the source code, documentation and other files in this
+repository. "Incredivation Hardware" means a hardware product designed and
+sold by Incredivation, Inc. or under its authorization.
+
+2. Permission
+
+Subject to the conditions below, Incredivation, Inc. grants you a worldwide,
+royalty-free, non-exclusive permission to use, copy and modify the Software,
+and to distribute it in source or compiled form, alone or as part of your own
+software, including software you sell or keep private.
+
+3. Conditions
+
+a. The Software, and anything derived from it, may be used only to operate,
+   test, or communicate with Incredivation Hardware. It may not be used with,
+   or adapted to work with, any other hardware.
+
+b. Every copy or substantial portion of the Software that you distribute must
+   include this license and the copyright notice above. Your own software
+   that merely includes or calls the Software may be under terms of your
+   choosing, provided those terms keep condition 3a in force for the Software.
+
+c. You may not reverse engineer, decompile or disassemble Incredivation
+   Hardware or the firmware inside it, or use the Software to help anyone do
+   so, except to the extent that applicable law expressly permits it despite
+   this restriction. Reading and modifying the Software itself is allowed.
+
+d. This license gives no right to use the names, logos or trademarks of
+   Incredivation, Inc., except to state truthfully that your software works
+   with Incredivation Hardware.
+
+4. Use with open-source software
+
+You may use the Software with, and distribute it alongside, software under an
+open-source license, and you may release your own software that uses the
+Software under an open-source license of your choosing. This is allowed
+whenever that license leaves the Software itself under this license with all
+of its conditions intact. Permissive licenses such as the BSD, MIT and Apache
+2.0 licenses do this.
+
+It is not allowed where an open-source license would require the Software to
+be offered under that license's terms, or would remove or override any
+condition of this license. If a license of that kind applies to your
+software, you must keep the Software a separate work under this license, or
+not combine them. In every case the Software stays under this license.
+
+5. Ownership
+
+The Software is licensed, not sold. Incredivation, Inc. keeps all rights not
+expressly granted here. This is not an open-source license.
+
+6. Termination
+
+This permission ends automatically if you break any condition above. On
+termination you must stop using and distributing the Software.
+
+7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. Limitation of liability
+
+IN NO EVENT SHALL INCREDIVATION, INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
